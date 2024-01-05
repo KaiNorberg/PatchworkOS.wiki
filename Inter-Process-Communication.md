@@ -1,4 +1,4 @@
-### The following is not yet implemented. Instead, think of it as a guide for how I wish to implement IPC.
+### The following is not yet implemented.
 
 ***
 
