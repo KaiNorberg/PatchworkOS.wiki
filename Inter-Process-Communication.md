@@ -16,7 +16,7 @@ int main()
     uint32_t pipeFd[2];
     pipe(pipeFd);
 
-    subscribe(pipeFd[1], IRQ_KEYBOARD);
+    subscribe(pipeFd[1], ...);
 
     while (1)
     {
