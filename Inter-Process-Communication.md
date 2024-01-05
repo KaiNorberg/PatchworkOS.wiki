@@ -6,7 +6,7 @@
 
 In Patchwork, pipes are used for two types of one way communication, process to process communication and kernel to process communication (Message passing).
 
-### Message passing (Undecided)
+### Message passing
 
 The equivalent of message passing is done via the [kpipe]() syscall.
 
