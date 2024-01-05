@@ -8,19 +8,20 @@ In Patchwork, pipes are used for two types of one way communication, process to 
 
 ### Message passing
 
-The equivalent of message passing is done via the kpipe syscall.
+Messages can be passed from the kernel via the subscribe and pipe syscalls.
 
 ```c
 int main()
 {
-    FILE* kernelPipe = kpipe(...);
+    uint32_t pipeFd[2];
+    pipe(pipeFd);
+
+    subscribe(pipeFd[1], IRQ_KEYBOARD);
 
     while (1)
     {
         Event event;
-        read(kernelPipe, &event, sizeof(Event));
-
-        //Do stuff...
+        read(pipeFd[0], &event, sizeof(Event));
     }
     
     return 0;
