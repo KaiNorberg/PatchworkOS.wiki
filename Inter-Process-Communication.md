@@ -8,7 +8,7 @@ In Patchwork, pipes are used for two types of one way communication, process to 
 
 ### Message passing
 
-The equivalent of message passing is done via the [kpipe]() syscall.
+The equivalent of message passing is done via the kpipe syscall.
 
 ```c
 int main()
