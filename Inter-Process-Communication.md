@@ -13,12 +13,12 @@ The equivalent of message passing is done via the kpipe syscall.
 ```c
 int main()
 {
-    FILE* kernelPipe = sys_kpipe(...);
+    FILE* kernelPipe = kpipe(...);
 
     while (1)
     {
         Event event;
-        sys_read(kernelPipe, &event, sizeof(Event));
+        read(kernelPipe, &event, sizeof(Event));
 
         //Do stuff...
     }
