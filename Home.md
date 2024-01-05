@@ -1,4 +1,3 @@
-Welcome to the PatchworkOS wiki!
+## Welcome to the PatchworkOS Wiki!
 
-This wiki is meant to provide short, hopefully self-explanatory code examples, so don't expect to find in depth descriptions of how Patchwork works.
-
+The primary goal of this wiki is to provide short, hopefully self-explanatory code examples to create an overview of how Patchwork works. Don't expect to find detailed descriptions.
