@@ -1,7 +1,7 @@
 ### The following is not yet implemented.
 
 ***
-
+<!---
 ## Pipes
 
 In Patchwork, pipes are used for two types of one way communication, process to process communication and kernel to process communication (Message passing).
@@ -27,8 +27,7 @@ int main()
     return 0;
 }
 ```
-
-
+-->
 
 
 
