@@ -1,5 +1,5 @@
 ## Welcome to the Asym Wiki!
 
-The goal of this wiki is to provide short, hopefully self-explanatory code examples and to create an overview of how Patchwork works and to allow me to take notes while developing the OS. Don't expect to find detailed descriptions.
+The goal of this wiki is to provide a short overview of how Asym works and how to interact with it.
 
 Anything and everything written in here is subject to change.
