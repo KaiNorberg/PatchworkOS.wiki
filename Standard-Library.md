@@ -14,7 +14,7 @@ The standard library of patchwork is an extension of the C standard library, in 
 
 ## sys/io.h
 
-In Patchwork all IO is Synchronous but Non-Blocking, what this means is that from the perspective of a process it never blocks, it just retrieves the data and returns even if retrieving the data requires the process to block. Imagine that a process is reading from a disk from the perspective of the process the kernel just reads the data from the disk and then returns, the process is not aware of the block. But let's say a process reads from a keyboard or other device and no data is available, then it also won't block, it will just return that 0 bytes were read. This creates the illusion that the kernel never blocks, and of course blocking behavior can be implemented on top of this with poll().
+In Patchwork all IO is Synchronous but Non-Blocking, what this means is admittedly a bit vague. For example when reading from a disk or device, the process sees the kernel retrieving the data but is unaware of any block, only noticing a delay, this is the same behavior you'd have in typical operating systems. However, in devices or similar with no available data, it immediately returns 0 bytes read, without waiting for data to be available. This creates the illusion that the kernel never blocks. Blocking behavior can be implemented on top of this with poll(). This makes the system both simpler and more versatile.
 
 ### `fd_t open(const char* path)`
 - **Description:** Returns a file descriptor to the opened file.
